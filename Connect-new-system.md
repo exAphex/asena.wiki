@@ -1,4 +1,4 @@
-# Create new target system
+# 1. Create new target system
 1. Navigate to _Systems_ and click on _Add System_ icon:  
 <img src="https://raw.githubusercontent.com/exAphex/asena/master/assets/2_connecttargetsystem/1_create.png" width="600"/><br>
 2. Fill in the following information:
@@ -8,18 +8,30 @@
 <img src="https://raw.githubusercontent.com/exAphex/asena/master/assets/2_connecttargetsystem/2_createsystem.png" width="300"/><br>
 3. Save.
 
-# Edit target system
+# 2. Edit target system
 1. Navigate to _Systems_ and click on the _Edit System_ icon:  
 <img src="https://raw.githubusercontent.com/exAphex/asena/master/assets/2_connecttargetsystem/3_editsystem.png" width="600"/><br>
 2. You can edit the description and activate/deactivate the target system:  
 <img src="https://raw.githubusercontent.com/exAphex/asena/master/assets/2_connecttargetsystem/4_systemoverview.png" width="600"/><br>
 
-# Setup target system properties
+# 3. Setup target system properties
 Depending on the target system type, you will need to set properties like connection details or communication user details. Asena will provide you a standard set of properties. A detailed documentation about the specific properties can be found on the [connectors wiki page]().
 
-1. Open the target system overview like described in the last step and change to _Connection properties_:
+1. Open the target system overview like described in the last step and choose _Connection properties_:
 <img src="https://raw.githubusercontent.com/exAphex/asena/master/assets/2_connecttargetsystem/5_connectionproperties.png" width="600"/><br>
 
 2. You can edit/add/delete a connection property clicking on the plus/penicl/bin icon.  
 3. In the following dialog you can customize the connection parameter:  
 <img src="https://raw.githubusercontent.com/exAphex/asena/master/assets/2_connecttargetsystem/6_editconnectionproperty.png" width="300"/><br>
+
+# 4. Set read mappings
+For reading entities from remote systems you will need to provide a mapping of the target system attributes to the SCIM schema. Asena will provide you a set of pre-set mappings depending on the selected system type. You can customize the attributes to your needs. Setting a transformation in the read mapping copy the attribute of the target system, execute the transformation on it before mapping it to the SCIM attribute. This step is explained [here]().
+
+1. Open the target system overview and choose _Read mappings_:  
+
+2. Either create a new mapping (plus icon), edit an existing mapping (pencil icon) or delete one (bin icon).  
+3. On creation or on edit the following fields can be set:  
+* Source attribute is the attribute of the remote system. Asena will provide you a set of attributes, but you can extend it depending on the functionality of the connector.
+* Destination attribute is the SCIM attribute to whom the source attribute will be mapped into.
+* Transformation script can be used to modify the source attribute before being mapped.  
+4. Save.
