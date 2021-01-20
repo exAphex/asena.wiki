@@ -16,7 +16,7 @@ $ java -jar installer.jar
 # Service installation
 It is recommended to install Asena as a systemd service for automatic startup on reboot. You will need to copy _asena.service_ to the systemd service directory and enable/start the service:
 ``` 
-$ cp /path/to/asena/asena.service /etc/systemd/system
+$ cp /path/to/asena/asena.service /etc/systemd/system/
 $ systemctl enable asena.service
 $ systemctl start asena.service
 ``` 
