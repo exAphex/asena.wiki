@@ -32,7 +32,7 @@ For reading entities from remote systems you will need to provide a mapping of t
 
 2. Either create a new mapping (plus icon), edit an existing mapping (pencil icon) or delete one (bin icon).  
 3. On creation or on edit the following fields can be set:  
-* Source attribute is the attribute of the remote system. Asena will provide you a set of attributes, but you can extend it depending on the functionality of the connector.
+* Source attribute is the attribute of the target system. Asena will provide you a set of attributes, but you can extend it depending on the functionality of the connector.
 * Destination attribute is the SCIM attribute to whom the source attribute will be mapped into.
 * Transformation script can be used to modify the source attribute before being mapped.  
 <img src="https://raw.githubusercontent.com/exAphex/asena/master/assets/2_connecttargetsystem/8_editreadmapping.png" width="300"/><br>
@@ -43,8 +43,13 @@ For reading entities from remote systems you will need to provide a mapping of t
 When writing entities to a target system you will need to provide a mapping of the SCIM attributes to the target system attributes. Asena will provide you a set of pre-set mappings. You can customize the attributes to your needs. Setting a transformation in the write mapping will take the SCIM attribute and execute the transformation before mapping it to the remote system attribute. This step is explained [here]().
 
 1. Open the target system overview and choose _Write mappings_:  
-<img src="https://raw.githubusercontent.com/exAphex/asena/master/assets/2_connecttargetsystem/7_readmapping.png" width="600"/><br>
+<img src="https://raw.githubusercontent.com/exAphex/asena/master/assets/2_connecttargetsystem/9_writemapping.png" width="600"/><br>
 
+2. Either create a new mapping (plus icon), edit an existing mapping (pencil icon) or delete one (bin icon).  
+3. On creation or on edit the following fields can be set:  
 * Source attribute is the SCIM attribute. 
-* Destination attribute is the remote system attribute to whom the source attribute will be mapped into. Asena will provide you a set of attributes, but you can extend it depending on the functionality of the connector.
-* Transformation script can be used to modify the source attribute before being mapped.
+* Destination attribute is the target system attribute to whom the source attribute will be mapped into. Asena will provide you a set of attributes, but you can extend it depending on the functionality of the connector.
+* Transformation script can be used to modify the source attribute before being mapped.  
+<img src="https://raw.githubusercontent.com/exAphex/asena/master/assets/2_connecttargetsystem/10_editwritemapping.png" width="300"/><br>
+
+4. Save.
