@@ -1,4 +1,4 @@
-# 1. Create new target system
+# Create new target system
 1. Navigate to _Systems_ and click on _Add System_ icon:  
 <img src="https://raw.githubusercontent.com/exAphex/asena/master/assets/2_connecttargetsystem/1_create.png" width="600"/><br>
 2. Fill in the following information:
@@ -8,13 +8,13 @@
 <img src="https://raw.githubusercontent.com/exAphex/asena/master/assets/2_connecttargetsystem/2_createsystem.png" width="300"/><br>
 3. Save.
 
-# 2. Edit target system
+# Edit target system
 1. Navigate to _Systems_ and click on the _Edit System_ icon:  
 <img src="https://raw.githubusercontent.com/exAphex/asena/master/assets/2_connecttargetsystem/3_editsystem.png" width="600"/><br>
 2. You can edit the description and activate/deactivate the target system:  
 <img src="https://raw.githubusercontent.com/exAphex/asena/master/assets/2_connecttargetsystem/4_systemoverview.png" width="600"/><br>
 
-# 3. Setup target system properties
+# Setup target system properties
 Depending on the target system type, you will need to set properties like connection details or communication user details. Asena will provide you a standard set of properties. A detailed documentation about the specific properties can be found on the [connectors wiki page](https://github.com/exAphex/asena/wiki/Connectors).
 
 1. Open the target system overview like described in the last step and choose _Connection properties_:
@@ -24,8 +24,8 @@ Depending on the target system type, you will need to set properties like connec
 3. In the following dialog you can customize the connection parameter:  
 <img src="https://raw.githubusercontent.com/exAphex/asena/master/assets/2_connecttargetsystem/6_editconnectionproperty.png" width="300"/><br>
 
-# 4. Set read mappings
-For reading entities from remote systems you will need to provide a mapping of the target system attributes to the SCIM schema. Asena will provide you a set of pre-set mappings depending on the selected system type. You can customize the attributes to your needs. Setting a transformation in the read mapping copy the attribute of the target system, execute the transformation on it before mapping it to the SCIM attribute. This step is explained [here]().
+# Set read mappings
+For reading entities from remote systems you will need to provide a mapping of the target system attributes to the SCIM schema. Asena will provide you a set of pre-set mappings depending on the selected system type. You can customize the attributes to your needs. Setting a transformation in the read mapping take the attribute of the target system and execute the transformation on it before mapping it to the SCIM attribute. This step is explained [here]().
 
 1. Open the target system overview and choose _Read mappings_:  
 <img src="https://raw.githubusercontent.com/exAphex/asena/master/assets/2_connecttargetsystem/7_readmapping.png" width="600"/><br>
@@ -38,3 +38,13 @@ For reading entities from remote systems you will need to provide a mapping of t
 <img src="https://raw.githubusercontent.com/exAphex/asena/master/assets/2_connecttargetsystem/8_editreadmapping.png" width="300"/><br>
 
 4. Save.
+
+# Set write mappings
+When writing entities to a target system you will need to provide a mapping of the SCIM attributes to the target system attributes. Asena will provide you a set of pre-set mappings. You can customize the attributes to your needs. Setting a transformation in the write mapping will take the SCIM attribute and execute the transformation before mapping it to the remote system attribute. This step is explained [here]().
+
+1. Open the target system overview and choose _Write mappings_:  
+<img src="https://raw.githubusercontent.com/exAphex/asena/master/assets/2_connecttargetsystem/7_readmapping.png" width="600"/><br>
+
+* Source attribute is the SCIM attribute. 
+* Destination attribute is the remote system attribute to whom the source attribute will be mapped into. Asena will provide you a set of attributes, but you can extend it depending on the functionality of the connector.
+* Transformation script can be used to modify the source attribute before being mapped.
