@@ -1,3 +1,11 @@
+# Steps
+1. [Create new target system](#create-new-target-system)
+2. [Edit target system](#edit-target-system)
+3. [Setup connection properties](#setup-connection-properties)
+4. [Set read mappings](#set-read-mappings)
+5. [Set write mappings](#set-write-mappings)
+6. [Activate system](#activate-system)
+
 # Create new target system
 1. Navigate to _Systems_ and click on _Add System_ icon:  
 <img src="https://raw.githubusercontent.com/exAphex/asena/master/assets/2_connecttargetsystem/1_create.png" width="600"/><br>
@@ -14,7 +22,7 @@
 2. You can edit the description and activate/deactivate the target system:  
 <img src="https://raw.githubusercontent.com/exAphex/asena/master/assets/2_connecttargetsystem/4_systemoverview.png" width="600"/><br>
 
-# Setup target system properties
+# Setup connection properties
 Depending on the target system type, you will need to set properties like connection details or communication user details. Asena will provide you a standard set of properties. A detailed documentation about the specific properties can be found on the [connectors wiki page](https://github.com/exAphex/asena/wiki/Connectors).
 
 1. Open the target system overview like described in the last step and choose _Connection properties_:
