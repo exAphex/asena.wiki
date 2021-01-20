@@ -53,3 +53,10 @@ When writing entities to a target system you will need to provide a mapping of t
 <img src="https://raw.githubusercontent.com/exAphex/asena/master/assets/2_connecttargetsystem/10_editwritemapping.png" width="300"/><br>
 
 4. Save.
+
+# Activate system
+To activate the SCIM Gateway to the target system, activate the system:  
+<img src="https://raw.githubusercontent.com/exAphex/asena/master/assets/2_connecttargetsystem/11_activate.png" width="600"/><br>
+Asena will provide you a SCIM endpoint and the user details for accessing it with basic auth.
+
+Deactivated target systems will always send back a 403 Forbidden on the endpoint!
