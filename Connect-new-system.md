@@ -5,7 +5,7 @@
 - Select a system type
 - Provide a name (must be unique)
 - Provide a description of the system (optional)    
-<img src="https://raw.githubusercontent.com/exAphex/asena/master/assets/2_connecttargetsystem/2_createsystem.png" width="600"/><br>
+<img src="https://raw.githubusercontent.com/exAphex/asena/master/assets/2_connecttargetsystem/2_createsystem.png" width="300"/><br>
 3. Save.
 
 # Edit target system
@@ -22,4 +22,4 @@ Depending on the target system type, you will need to set properties like connec
 
 2. You can edit/add/delete a connection property clicking on the plus/penicl/bin icon.  
 3. In the following dialog you can customize the connection parameter:  
-<img src="https://raw.githubusercontent.com/exAphex/asena/master/assets/2_connecttargetsystem/6_editconnectionproperty.png" width="600"/><br>
+<img src="https://raw.githubusercontent.com/exAphex/asena/master/assets/2_connecttargetsystem/6_editconnectionproperty.png" width="300"/><br>
