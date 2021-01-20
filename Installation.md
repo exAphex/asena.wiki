@@ -32,7 +32,7 @@ $ java -jar asena.jar
 When the server is started you can navigate to _http://hostname:port_ and login with the [default credentials](https://github.com/exAphex/asena/wiki/Default-credentials).  
 Please do not forget to [change the default password](https://github.com/exAphex/asena/wiki/Change-admin-password) after your first login!
 
-
+Check out the [Getting started page](https://github.com/exAphex/asena/wiki/Getting-started) for connecting target systems to Asena.
 
 
 
