@@ -20,3 +20,6 @@ Depending on the target system type, you will need to set properties like connec
 1. Open the target system overview like described in the last step and change to _Connection properties_:
 <img src="https://raw.githubusercontent.com/exAphex/asena/master/assets/2_connecttargetsystem/5_connectionproperties.png" width="600"/><br>
 
+2. You can edit/add/delete a connection property clicking on the plus/penicl/bin icon.  
+3. In the following dialog you can customize the connection parameter:  
+<img src="https://raw.githubusercontent.com/exAphex/asena/master/assets/2_connecttargetsystem/6_editconnectionproperty.png" width="600"/><br>
