@@ -10,7 +10,7 @@ $ java -jar installer.jar
 | Provide a jdbc url to your database        | jdbc:postgresql://localhost:5431/postgres        | The JDBC url should include all informations other than the client credentials, which can be set in the next step|
 | Provide the name of the databaseuser        | postgres        | Select a pre-existing user with owner privileges on the database. This user will create a new schema called "asena"|
 | Provide the password of the database user        | example password        | |
-| Provide the type of your database        | Postgres        | Currently only Postgres is supported as a backend!|
+| Provide the type of your database        | postgres        | Currently only Postgres is supported as a backend!|
 | Provide a port for the scim gateway to listen to        | 8080        | This port will be used by asena for the frontend and the SCIM interactions. Please check first if port is not already in use!|
 
 # Service installation
