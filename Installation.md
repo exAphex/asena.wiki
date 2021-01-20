@@ -29,7 +29,7 @@ $ java -jar asena.jar
 ```
 
 # Next steps
-When the server is started you can navigate to http://<hostname>:<port>/ and login with the [default credentials]()
+When the server is started you can navigate to http://_hostname_:_port_/ and login with the [default credentials]()
 
 
 
