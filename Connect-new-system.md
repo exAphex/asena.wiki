@@ -15,7 +15,7 @@
 <img src="https://raw.githubusercontent.com/exAphex/asena/master/assets/2_connecttargetsystem/4_systemoverview.png" width="600"/><br>
 
 # 3. Setup target system properties
-Depending on the target system type, you will need to set properties like connection details or communication user details. Asena will provide you a standard set of properties. A detailed documentation about the specific properties can be found on the [connectors wiki page]().
+Depending on the target system type, you will need to set properties like connection details or communication user details. Asena will provide you a standard set of properties. A detailed documentation about the specific properties can be found on the [connectors wiki page](https://github.com/exAphex/asena/wiki/Connectors).
 
 1. Open the target system overview like described in the last step and choose _Connection properties_:
 <img src="https://raw.githubusercontent.com/exAphex/asena/master/assets/2_connecttargetsystem/5_connectionproperties.png" width="600"/><br>
