@@ -22,4 +22,4 @@ Currently only hardcoded connectors are supported by asena. In the next releases
 | -----------|:---------:|:---------:| 
 | SAP Identity Management        | :white_check_mark:        |:white_check_mark:        |
 | Okta        | :yellow_square:        |:yellow_square:        |
-| One Identity        | :yellow_square:        |:yellow_square:        |
+| One Identity        | :white_check_mark:        |:yellow_square:        |
