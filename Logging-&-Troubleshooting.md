@@ -1,10 +1,10 @@
 # Log level
 Asena has a logging mechanism with different kinds of logging levels. These are the supported ones:
-* INFO
+* TRACE
 * DEBUG
-* WARNING
+* INFO
+* WARN
 * ERROR
-* NONE
 
 The default logging level is ERROR.  
 If no valid logging level is set, NONE will be used. It is **not recommended** to use INFO/DEBUG/WARNING on a productive instance, because it might slow down the performance and fill up your database.
@@ -13,7 +13,7 @@ If no valid logging level is set, NONE will be used. It is **not recommended** t
 
 To set the loglevel change the following line in application.properties in the installation folder of Asena:
 ```
-com.asena.scimgateway.logger.level=NONE
+logging.level.root=ERROR
 ```
 Restart the server to take the changes in effect.
 
