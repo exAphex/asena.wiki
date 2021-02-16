@@ -14,7 +14,7 @@ Currently only hardcoded connectors are supported by asena. In the next releases
 | -----------|:---------:|:---------:| :---------:|  :---------:| 
 | LDAP        | :white_check_mark:        |:white_check_mark:        |:white_check_mark:        |:white_check_mark:        |
 | SAP Analytics Cloud        | :white_check_mark:       | :white_check_mark:       | :white_check_mark:       | :white_check_mark: |
-
+| Microsoft Azure        | :white_check_mark:       | :white_check_mark:       | :white_check_mark:       | :white_check_mark: |
 
 ## Client systems
 
