@@ -7,3 +7,8 @@
 */
 function getSystemProperty()
 ```
+
+Example:
+```
+var azureDomain = getSystemProperty("azure.domain.name");
+```
